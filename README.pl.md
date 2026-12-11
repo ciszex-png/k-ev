@@ -72,12 +72,25 @@ Jeśli nie możesz postawić własnego serwera, mogę grzecznościowo udostępni
 - Twoje dane logowania przechodzą jednak przez mój serwer (i pośrednika mojego hostingu). Korzystaj z tej opcji tylko wtedy, gdy Ci to odpowiada. W przeciwnym razie postaw własny serwer (sposób B) albo użyj Scriptable (sposób A).
 - To darmowa, grzecznościowa usługa bez gwarancji dostępności. Dostęp może zostać ograniczony lub wycofany, np. gdy Kia zacznie blokować zbyt wiele logowań z jednego adresu.
 
-## 3. Pozostałe ustawienia
+## 3. Ustawienia w aplikacji Zepp (telefon)
 
-- **PIN Kia Connect:** 4 cyfry. Niektóre auta wymagają go do grzania i zamka.
-- **Zezwól na OTWIERANIE auta z zegarka:** domyślnie wyłączone. Włącz tylko wtedy, gdy chcesz otwierać auto z zegarka.
-- **Tryb DEMO:** przykładowe dane, bez auta.
+Wszystkie ustawienia K-EV są w telefonie: **Zepp → Urządzenie → Aplikacje → K-EV → Ustawienia**.
+
+<img src="obrazy/ustawienia.png" width="300" align="right" alt="Ustawienia K-EV w aplikacji Zepp">
+
+Od góry:
+
+- **Status:** zielony napis „Logged in: EV6 (package from …)” znaczy, że telefon ma ważną sesję Kia. Pod nim „Phone part started” to godzina ostatniego uruchomienia części telefonicznej K-EV. Jeśli ta godzina jest stara albo zegarek nie może się połączyć, zamknij całkowicie aplikację Zepp i otwórz ją ponownie.
+- **Język:** dotyczy zegarka i tego ekranu.
+- **Wklej pakiet logowania:** dla sposobu A (Scriptable). Stuknij i wklej pakiet `EV6:...`.
+- **PIN Kia Connect:** 4 cyfry. Niektóre auta wymagają go do grzania i zamka. Widać tylko „zapisany”.
+- **Zezwól na OTWIERANIE auta z zegarka:** domyślnie wyłączone. Włącz tylko wtedy, gdy chcesz otwierać auto z zegarka. Zamykanie działa zawsze.
+- **Automatyczne logowanie:** dla sposobów B i C. Wpisz **e-mail** i **hasło** Kia Connect, **adres serwera logowania** i **klucz serwera**. Gdy brakuje e-maila albo hasła, K-EV pokazuje tu ostrzeżenie, a zegarek prosi o zalogowanie.
+- **Tryb DEMO:** przykładowe dane bez auta i bez logowania. Dobry do wypróbowania aplikacji.
 - **Wyloguj:** usuwa z telefonu tokeny, e-mail i hasło.
+- **Dziennik logowania:** ostatnie 15 zdarzeń logowania i odświeżania z godzinami. Gdy coś nie działa, dołącz zrzut tej listy do zgłoszenia. Nie ma w niej haseł.
+
+<br clear="right">
 
 ## 4. Obsługa na zegarku
 

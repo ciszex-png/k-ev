@@ -72,12 +72,25 @@ If you cannot run your own server, I may give you access to my login server as a
 - Your login data still passes through my server (and my hosting provider's proxy). Use this option only if you are comfortable with that; otherwise run your own server (Option B) or use Scriptable (Option A).
 - This is a free courtesy service with no guarantee of availability. Access can be limited or withdrawn, for example if Kia starts blocking too many logins from one address.
 
-## 3. Other settings
+## 3. Settings in the Zepp app (phone)
 
-- **Kia Connect PIN:** 4 digits, needed by some cars for climate and lock.
-- **Allow UNLOCKING the car from the watch:** off by default. Turn it on only if you want to unlock from the watch.
-- **DEMO mode:** sample data, no car needed.
-- **Log out:** removes tokens, e-mail and password from the phone.
+All K-EV settings are on your phone: **Zepp → Device → Apps → K-EV → Settings**.
+
+<img src="obrazy/ustawienia.png" width="300" align="right" alt="K-EV settings in the Zepp app">
+
+From the top:
+
+- **Status line:** green "Logged in: EV6 (package from …)" means the phone has a valid Kia session. Below it, "Phone part started" shows when the phone side of K-EV last started. If that time is old, or the watch cannot connect, close the Zepp app completely and open it again.
+- **Language:** applies to both the watch and this screen.
+- **Paste login package:** for Option A (Scriptable). Tap it and paste the `EV6:...` package.
+- **Kia Connect PIN:** 4 digits. Some cars need it for climate and lock. It is shown only as "saved".
+- **Allow UNLOCKING the car from the watch:** off by default. Turn it on only if you want to unlock from the watch. Locking always works.
+- **Automatic login:** for Options B and C. Enter your Kia Connect **e-mail** and **password**, the **login server address** and the **server key**. If the e-mail or password is missing, K-EV shows a warning here and the watch asks you to log in.
+- **DEMO mode:** sample data with no car and no login. Useful for trying the app.
+- **Log out:** removes the tokens, e-mail and password from the phone.
+- **Login log:** the last 15 login and refresh events, with times. If something does not work, take a screenshot of this list when you report a problem. It contains no passwords.
+
+<br clear="right">
 
 ## 4. Using the watch
 
