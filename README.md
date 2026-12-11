@@ -102,6 +102,14 @@ From the top:
 | Lock/unlock | Tap the padlock, then tap again to confirm |
 | Climate presets | Tap the gear icon |
 
+<table><tr>
+<td align="center"><img src="obrazy/zegarek-1.png" width="160"><br><sub>Main screen</sub></td>
+<td align="center"><img src="obrazy/zegarek-2.png" width="160"><br><sub>Climate started</sub></td>
+<td align="center"><img src="obrazy/zegarek-3.png" width="160"><br><sub>Charging</sub></td>
+<td align="center"><img src="obrazy/zegarek-4.png" width="160"><br><sub>Climate presets</sub></td>
+<td align="center"><img src="obrazy/zegarek-5.png" width="160"><br><sub>Climate extras</sub></td>
+</tr></table>
+
 ## 5. Troubleshooting
 
 - **"No connection – restart Zepp" (iPhone):** this is a known issue in the Zepp app on iOS ([zeppos-samples #90](https://github.com/zepp-health/zeppos-samples/issues/90)). Close the Zepp app completely (swipe it up in the app switcher) and open it again.

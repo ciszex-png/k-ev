@@ -102,6 +102,14 @@ Od góry:
 | Zamknięcie/otwarcie | Dotknij kłódki, potem jeszcze raz, żeby potwierdzić |
 | Nastawy grzania | Dotknij zębatki |
 
+<table><tr>
+<td align="center"><img src="obrazy/zegarek-1.png" width="160"><br><sub>Ekran główny</sub></td>
+<td align="center"><img src="obrazy/zegarek-2.png" width="160"><br><sub>Grzanie włączone</sub></td>
+<td align="center"><img src="obrazy/zegarek-3.png" width="160"><br><sub>Ładowanie</sub></td>
+<td align="center"><img src="obrazy/zegarek-4.png" width="160"><br><sub>Ustawienia grzania</sub></td>
+<td align="center"><img src="obrazy/zegarek-5.png" width="160"><br><sub>Dodatki grzania</sub></td>
+</tr></table>
+
 ## 5. Rozwiązywanie problemów
 
 - **„Brak połączenia – uruchom ponownie Zepp” (iPhone):** to znany błąd aplikacji Zepp na iOS ([zeppos-samples #90](https://github.com/zepp-health/zeppos-samples/issues/90)). Zamknij Zepp całkowicie (przesuń go w górę w przełączniku aplikacji) i otwórz ponownie.
