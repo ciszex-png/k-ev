@@ -1,0 +1,13 @@
+# systemd service for a Linux VPS. Copy to /etc/systemd/system/k-ev.service
+[Unit]
+Description=K-EV login server
+After=network-online.target
+
+[Service]
+WorkingDirectory=/opt/k-ev
+ExecStart=/opt/k-ev/venv/bin/python /opt/k-ev/serwer.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
