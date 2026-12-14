@@ -55,14 +55,14 @@ Scriptable jest tylko na iPhone'a. Na Androidzie skorzystaj ze sposobu B.
 
 Jeśli uruchomisz mały serwer z folderu [`serwer-logowania`](serwer-logowania/README.pl.md), K-EV sam odnawia sesję Kia i Scriptable nie jest potrzebny.
 
-1. Postaw serwer według instrukcji w [`serwer-logowania/README.pl.md`](serwer-logowania/README.pl.md).
+1. Postaw serwer według instrukcji w [`serwer-logowania/README.pl.md`](serwer-logowania/README.pl.md). Działa na hostingu współdzielonym z panelem aplikacji Python (DirectAdmin, cPanel) albo na dowolnym VPS z Linuksem. Instrukcja pokazuje też, jak wygenerować klucz serwera.
 2. W ustawieniach K-EV wpisz:
    - **e-mail** i **hasło** do Kia Connect (oraz **PIN**, jeśli go używasz),
    - **adres serwera logowania** (`https://...`),
    - **klucz serwera** (`KLUCZ_API` z serwera).
 3. Otwórz K-EV na zegarku. Telefon zaloguje się przez Twój serwer.
 
-Serwer niczego nie zapisuje. E-mail, hasło i PIN są przechowywane tylko na Twoim telefonie i trafiają na serwer wyłącznie przy logowaniu.
+Serwer niczego nie zapisuje na dysku. E-mail, hasło i PIN są przechowywane tylko na Twoim telefonie i trafiają na serwer wyłącznie przy logowaniu.
 
 ### Sposób C: grzecznościowy dostęp do serwera autora
 

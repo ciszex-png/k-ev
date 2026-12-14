@@ -11,4 +11,4 @@ K-EV has no server of its own, and the developer does not collect, store or shar
 5. **Login server (optional).** If you enter a login server address in the settings, the phone sends your e-mail, password and PIN to it only when Kia ends the session. The server from this repository stores nothing and never writes the password to its logs. If you use the author's server as a courtesy (README, Option C), your login data passes through it only for the moment of logging in and is not stored.
 6. **No analytics, no advertising and no third-party SDKs.**
 7. **Third parties.** Communication with Kia Connect is subject to Kia's privacy policy. The Zepp app and the watch are subject to Zepp Health's privacy policy.
-8. **Contact:** ciszex@gmail.com
+8. **Contact:** [your e-mail]

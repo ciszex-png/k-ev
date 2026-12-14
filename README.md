@@ -55,14 +55,14 @@ Scriptable exists only for iPhone. On Android, use Option B.
 
 If you run the small server from [`serwer-logowania`](serwer-logowania/README.md), K-EV renews the Kia session automatically and you never need Scriptable.
 
-1. Set up the server as described in [`serwer-logowania/README.md`](serwer-logowania/README.md).
+1. Set up the server as described in [`serwer-logowania/README.md`](serwer-logowania/README.md). It works on shared hosting with a Python app panel (DirectAdmin, cPanel) or on any Linux VPS. The guide also shows how to generate your server key.
 2. In the K-EV settings, fill in:
    - your Kia Connect **e-mail** and **password** (and **PIN**, if you use one),
    - the **login server address** (`https://...`),
    - the **server key** (`KLUCZ_API` from the server).
 3. Open K-EV on the watch. The phone logs in through your server.
 
-The server stores nothing. Your e-mail, password and PIN are kept only on your phone and are sent to your server only at login.
+The server saves nothing to disk. Your e-mail, password and PIN are kept only on your phone and are sent to your server only at login.
 
 ### Option C – courtesy access to the author's server
 
